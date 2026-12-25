@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Mansurbek Satarov — Research &amp; Projects</title>
+    <link>https://mansurpro.netlify.app</link>
+    <description>AI researcher and AI/ML engineer. Ph.D. research across AI and agentic security, how models learn and behave, trustworthy and privacy-preserving machine learning, and safety evaluation — and production engineering across ML systems, AI agents, cloud infrastructure, and full-stack products, including leading a development team.</description>
+    <language>en-us</language>
+    <item>
+      <title>toaspire</title>
+      <link>https://mansurpro.netlify.app/projects/toaspire</link>
+      <description>A hall of 77 original browser exhibits — games, instruments and working machines — drawn and scored entirely in code, with a scrolling hub and a walkable 3D yard.</description>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">toaspire</guid>
+    </item>
+    <item>
+      <title>Multi-Agent Deep Research</title>
+      <link>https://mansurpro.netlify.app/projects/langgraph-deep-research</link>
+      <description>A LangGraph supervisor/worker research workflow that plans, gathers evidence, extracts structured findings, and writes sourced reports.</description>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">Multi-Agent Deep Research</guid>
+    </item>
+    <item>
+      <title>Retail Intelligence Platform</title>
+      <link>https://mansurpro.netlify.app/projects/retail-intelligence-platform</link>
+      <description>End-to-end Azure retail analytics: customer lifetime value, churn risk, basket associations, household search, and cached dashboards.</description>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">Retail Intelligence Platform</guid>
+    </item>
+    <item>
+      <title>RAG Assistant</title>
+      <link>https://mansurpro.netlify.app/projects/rag-assistant</link>
+      <description>A modular retrieval-augmented generation pipeline: ingestion, chunking, embeddings, ChromaDB vector search, and a conversational interface.</description>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">RAG Assistant</guid>
+    </item>
+    <item>
+      <title>rustainer</title>
+      <link>https://mansurpro.netlify.app/projects/rustainer</link>
+      <description>A Docker alternative written from scratch in Rust: one 6–7 MiB static binary with its own namespaces, cgroups, overlayfs, networking, image builder and registry client — no daemon, no runc.</description>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">rustainer</guid>
+    </item>
+    <item>
+      <title>voxide</title>
+      <link>https://mansurpro.netlify.app/projects/voxide</link>
+      <description>Offline, semantic voice control for developer workflows: say what you mean, and a local sentence-embedding model maps it to the right command.</description>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">voxide</guid>
+    </item>
+    <item>
+      <title>DocuParse</title>
+      <link>https://mansurpro.netlify.app/projects/docuparse</link>
+      <description>High-performance PDF/EPUB/MOBI → structured Markdown conversion with AI layout detection, LaTeX equation handling, and multilingual support.</description>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">DocuParse</guid>
+    </item>
+    <item>
+      <title>DinoMind Evolution</title>
+      <link>https://mansurpro.netlify.app/projects/dinomind-evolution</link>
+      <description>NEAT neuroevolution learns to play a dino runner — neural networks evolve generation by generation to dodge obstacles.</description>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">DinoMind Evolution</guid>
+    </item>
+    <item>
+      <title>DigitRecognizer</title>
+      <link>https://mansurpro.netlify.app/projects/digitrecognizer</link>
+      <description>A neural network handwritten from scratch in NumPy — forward propagation, backprop, and gradient descent on MNIST, no frameworks.</description>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">DigitRecognizer</guid>
+    </item>
+  </channel>
+</rss>
