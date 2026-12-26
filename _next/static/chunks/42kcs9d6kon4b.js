@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,75038,f=>{"use strict";f.s(["CLOTH",0,["#2447d8","#ff7aa8","#12a573","#fffaf0"],"CLOTH_2",0,["#5d83ff","#ffc9da","#8fe07a","#ffb916"],"JELLY",0,["#5b8cff","#ff5f93","#3fe0a0","#ffbe45"],"LEAD_AREA",0,"llm-security"])}]);
